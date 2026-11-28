@@ -339,6 +339,7 @@ type PhaseOneAlternativesSpec = {
   market: string;
   comparisonAngle: string;
   toolSlugs: string[];
+  followedToolSlugs?: string[];
   metaDescription?: string;
 };
 
@@ -355,6 +356,7 @@ function createPhaseOneAlternativesEntry(
       spec.metaDescription ??
       `Compare ${spec.anchorName} alternatives for ${spec.market}, including tools with different tradeoffs in ${spec.comparisonAngle}.`,
     toolSlugs: spec.toolSlugs,
+    followedToolSlugs: spec.followedToolSlugs,
     faq: [
       {
         question: `What is the best ${spec.anchorName} alternative?`,
