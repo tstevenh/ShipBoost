@@ -521,7 +521,9 @@ const phaseOneAlternativesEntries = Object.fromEntries(
       anchorName: "Chargebee",
       market: "subscription billing, recurring billing, and revenue operations",
       comparisonAngle: "billing complexity, revenue workflows, pricing experiments, dunning, and finance integrations",
-      toolSlugs: ["recurly", "paddle", "stripe", "maxio", "zoho-billing", "fastspring", "lemon-squeezy"],
+      toolSlugs: ["recurly", "paddle", "stripe", "maxio", "zoho-billing", "fastspring", "lemon-squeezy", "whop"],
+      // Paid placement, Nov 2026 ($149, Karina Egle).
+      followedToolSlugs: ["whop"],
     },
     {
       slug: "paddle",
