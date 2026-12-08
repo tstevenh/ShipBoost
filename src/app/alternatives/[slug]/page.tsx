@@ -20,7 +20,9 @@ import { buildBestPageSchema } from "@/server/seo/page-schema";
 import { alternativesSeoRegistry } from "@/server/seo/registry";
 
 export const revalidate = 1800;
-export const dynamicParams = false;
+// No `dynamicParams = false`: with it, any request that misses the ISR cache
+// (e.g. after a container restart) 404s with NoFallbackError instead of
+// rendering. Unknown slugs still 404 via notFound() below.
 
 type RouteContext = {
   params: Promise<{ slug: string }>;

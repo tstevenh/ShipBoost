@@ -27,7 +27,8 @@ import {
 // fresh; the longer window keeps background regen from defeating Neon's
 // 5-min scale-to-zero. See homepage note.
 export const revalidate = 1800;
-export const dynamicParams = false;
+// No `dynamicParams = false`: a cache miss would 404 (NoFallbackError) instead
+// of rendering. Unknown boards still 404 via isPublicLaunchBoard() below.
 
 type RouteContext = {
   params: Promise<{ board: string }>;
