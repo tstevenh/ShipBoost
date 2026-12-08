@@ -4,6 +4,16 @@ import remarkGfm from "remark-gfm";
 
 import { withShipboostUtm } from "@/lib/outbound-link";
 
+function isInternalHref(href: string) {
+  if (href.startsWith("/") && !href.startsWith("//")) return true;
+  try {
+    const host = new URL(href).hostname;
+    return host === "shipboost.io" || host === "www.shipboost.io";
+  } catch {
+    return false;
+  }
+}
+
 export type MarkdownHeading = {
   id: string;
   text: string;
@@ -126,6 +136,18 @@ export function MarkdownContent({ content }: { content: string }) {
         ),
         a: ({ href, children }) => {
           const isHash = href?.startsWith("#");
+          // Internal links stay in the same tab with no rel/UTM/outbound tracking,
+          // so they read as normal site navigation to readers and crawlers.
+          if (href && isInternalHref(href)) {
+            return (
+              <a
+                href={href}
+                className="font-bold text-foreground underline decoration-border underline-offset-4 transition-all hover:decoration-foreground"
+              >
+                {children}
+              </a>
+            );
+          }
           const trackedHref = isHash
             ? href
             : withShipboostUtm(href, {
