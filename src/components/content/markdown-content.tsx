@@ -4,11 +4,14 @@ import remarkGfm from "remark-gfm";
 
 import { withShipboostUtm } from "@/lib/outbound-link";
 
+const INTERNAL_ORIGINS = new Set(["https://shipboost.io", "https://www.shipboost.io"]);
+
+// Resolve against the site origin the way a browser would, so tricks like
+// "/\evil.com" (browsers read it as "//evil.com") count as external.
 function isInternalHref(href: string) {
-  if (href.startsWith("/") && !href.startsWith("//")) return true;
+  if (/[\\\s\u0000-\u001f]/.test(href)) return false;
   try {
-    const host = new URL(href).hostname;
-    return host === "shipboost.io" || host === "www.shipboost.io";
+    return INTERNAL_ORIGINS.has(new URL(href, "https://shipboost.io").origin);
   } catch {
     return false;
   }
@@ -138,7 +141,7 @@ export function MarkdownContent({ content }: { content: string }) {
           const isHash = href?.startsWith("#");
           // Internal links stay in the same tab with no rel/UTM/outbound tracking,
           // so they read as normal site navigation to readers and crawlers.
-          if (href && isInternalHref(href)) {
+          if (href && !isHash && isInternalHref(href)) {
             return (
               <a
                 href={href}
