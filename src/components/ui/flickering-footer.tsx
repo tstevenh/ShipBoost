@@ -267,13 +267,6 @@ const featuredBadges: FeaturedBadge[] = [
     imageStyle: { borderRadius: 10, width: 200, height: 60 },
   },
   {
-    id: "good-ai-tools",
-    href: "https://goodaitools.com/ai/shipboost",
-    src: "https://goodaitools.com/assets/images/badge.png",
-    alt: "Badge",
-    height: 54,
-  },
-  {
     id: "neeed-directory",
     href: "https://neeed.directory/products/shipboost?utm_source=shipboost",
     src: "https://neeed.directory/badges/neeed-badge-light.svg",
@@ -511,20 +504,6 @@ const featuredBadges: FeaturedBadge[] = [
     height: 54,
   },
   {
-    id: "milliondothomepage",
-    href: "https://milliondothomepage.com/product/shipboost",
-    src: "https://milliondothomepage.com/assets/images/badge.png",
-    alt: "Badge",
-    height: 54,
-  },
-  {
-    id: "launchclash",
-    href: "https://launchclash.com/product/shipboost",
-    src: "https://launchclash.com/static/images/badge.png",
-    alt: "Featured on Submit Your Product - LaunchClash",
-    imageStyle: { height: 54 },
-  },
-  {
     id: "shinylaunch",
     href: "https://shinylaunch.com/product/shipboost",
     src: "https://shinylaunch.com/static/images/badge.png",
@@ -629,15 +608,6 @@ const featuredBadges: FeaturedBadge[] = [
     rel: "noopener noreferrer",
   },
   {
-    id: "saasscout",
-    href: "https://saasscout.org",
-    src: "https://saasscout.org/badge.svg",
-    alt: "Featured on SaaS Scout",
-    width: 200,
-    height: 60,
-    rel: "noopener",
-  },
-  {
     id: "earlylaunch",
     href: "https://earlylaunch.online",
     alt: "EarlyLaunch",
@@ -660,14 +630,6 @@ const featuredBadges: FeaturedBadge[] = [
     imageStyle: { height: 54, width: "auto" },
   },
   {
-    id: "collectai",
-    href: "https://collectai.tools/item/shipboost",
-    src: "https://img.collectai.tools/badge-light.svg",
-    alt: "Listed on CollectAI",
-    rel: "dofollow",
-    imageStyle: { height: 54, width: "auto" },
-  },
-  {
     id: "saascubes",
     href: "https://saascubes.com",
     src: "https://saascubes.com/images/badges/badge-gold.png",
@@ -676,13 +638,6 @@ const featuredBadges: FeaturedBadge[] = [
     height: 54,
     rel: "noopener",
     title: "Listed on SaaS Cubes",
-  },
-  {
-    id: "aitrovex",
-    href: "https://aitrovex.com/item/shipboost",
-    src: "https://aitrovex.com/badge-listed-light.svg",
-    alt: "Listed on AITroveX",
-    imageStyle: { height: 54, width: "auto" },
   },
   {
     id: "shipgrowth",
@@ -697,14 +652,6 @@ const featuredBadges: FeaturedBadge[] = [
     href: "https://indieshowcase.io",
     src: "https://indieshowcase.io/badge/featured-light.svg",
     alt: "Featured on IndieShowcase",
-  },
-  {
-    id: "kickproduct",
-    href: "https://kickproduct.com/products/69ddc553a67151165ad3856b",
-    src: "https://www.kickproduct.com/listedbadge.png",
-    alt: "Listed on Kick Product",
-    width: 250,
-    rel: "noopener noreferrer",
   },
   {
     id: "launchvoid",
@@ -918,13 +865,6 @@ const featuredBadges: FeaturedBadge[] = [
     height: 54,
   },
   {
-    id: "saashubdirectory",
-    href: "https://saashubdirectory.com",
-    src: "https://saashubdirectory.com/assets/images/badge.png",
-    alt: "SaaS Hub Directory",
-    height: 54,
-  },
-  {
     id: "sourcedir",
     href: "https://sourcedir.com",
     src: "https://sourcedir.com/assets/images/badge.png",
@@ -1050,15 +990,6 @@ const featuredBadges: FeaturedBadge[] = [
     src: "https://buildvoyage.com/images/featured_badge.png",
     alt: "Featured on BuildVoyage",
     width: 200,
-  },
-  {
-    id: "showmeyoursite",
-    href: "https://showmeyour.site/site/08eea775-1f1f-41fa-aa68-0dac2a3e7248",
-    src: "https://showmeyour.site/badge.svg",
-    alt: "Listed on ShowMeYourSite",
-    rel: "dofollow",
-    width: 200,
-    height: 56,
   },
   {
     id: "indieai",
